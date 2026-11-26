@@ -1,0 +1,16 @@
+# model weights and data (too large for GitHub)
+*.pth
+*.pt
+*.zip
+data/
+input/
+
+# outputs
+submission.csv
+wandb/
+
+# python / jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env

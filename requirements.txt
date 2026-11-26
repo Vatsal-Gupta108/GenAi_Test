@@ -1,0 +1,11 @@
+torch
+torchvision
+segmentation-models-pytorch
+timm
+opencv-python
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+wandb
