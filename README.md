@@ -44,3 +44,7 @@ Or open `notebooks/final_notebook.ipynb` and use **Save & Run All**.
 
 ## Branches
 `main` holds the latest stable version. Each milestone has its own branch (`milestone-1` … `milestone-5`).
+
+## Milestone completion record
+- Milestone 2 — Completed: 30 October 2026.
+- Milestone 3 — Completed: 6 November 2026.
